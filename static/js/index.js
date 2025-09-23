@@ -1,5 +1,5 @@
 const app = () => {
-  const socket = io('https://chat-nestjs-cfht.onrender.com/');
+  const socket = io('https://chat-nestjs-vfri.onrender.com/');
   // const socket = io('http://localhost:3000');
   const msgInput = document.querySelector('.message-input');
   const msgList = document.querySelector('.messages-list');
@@ -10,7 +10,7 @@ const app = () => {
   const getMessages = async () => {
     try {
       const { data } = await axios.get(
-        'https://chat-nestjs-cfht.onrender.com/chat',
+        'https://chat-nestjs-vfri.onrender.com/chat',
       );
       // 'http://localhost:3000/chat'
 
